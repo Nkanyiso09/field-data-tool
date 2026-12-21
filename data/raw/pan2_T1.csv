@@ -1,3 +1,6 @@
 date,recorder,pan,transect,distance_m,species,cover_pct,notes
 2026-06-12,NG,Salt Pan 2,T1,0,Bareground,70,
 2026-06-12,NG,Salt Pan 2,T1,0,Juncus_dregeanus,15,wet patch
+2026-06-12,NG,Salt Pan 2,T1,10,Juncus_dregenus,30,
+2026-06-12,NG,Salt Pan 2,T1,10,Bareground,120,
+2026-06-12,NG,Salt Pan 2,T1,20,,40,
