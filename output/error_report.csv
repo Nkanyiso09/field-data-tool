@@ -1,7 +1,7 @@
 row,source_file,column,issue,suggestion
+2,pan1_T1.csv,cover_pct,total cover 145% in Salt Pan 1 T1 at 0 m is over 100,
+5,pan1_T1.csv,species,duplicate record for this species in this quadrat,
 4,pan2_T1.csv,species,unknown species 'Juncus_dregenus',did you mean 'Juncus_dregeanus'?
+4,pan2_T1.csv,cover_pct,total cover 150% in Salt Pan 2 T1 at 10 m is over 100,
 5,pan2_T1.csv,cover_pct,cover 120 is outside 0 to 100,
 6,pan2_T1.csv,species,missing value,
-5,pan1_T1.csv,species,duplicate record for this species in this quadrat,
-2,pan1_T1.csv,cover_pct,total cover 145% in Salt Pan 1 T1 at 0 m is over 100,
-4,pan2_T1.csv,cover_pct,total cover 150% in Salt Pan 2 T1 at 10 m is over 100,

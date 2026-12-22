@@ -52,4 +52,4 @@ def validate(data, species_list):
             flag(group.index[0], "cover_pct",
                  f"total cover {total:g}% in {pan} {transect} at {dist} m is over 100")
 
-    return pd.DataFrame(problems)
+    return pd.DataFrame(problems).sort_values(["source_file", "row"]) if problems else pd.DataFrame()
