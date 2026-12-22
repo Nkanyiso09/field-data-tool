@@ -14,6 +14,7 @@ def load_field_files(folder):
         # make column names consistent: "Cover %" -> "cover_%"
         df.columns = [c.strip().lower().replace(" ", "_") for c in df.columns]
         df["source_file"] = path.name  # remember where each row came from
+        df["source_row"] = df.index + 2  # line number in the original file (line 1 is the header)
         frames.append(df)
     if not frames:
         raise FileNotFoundError(f"No CSV or Excel files found in {folder}")
