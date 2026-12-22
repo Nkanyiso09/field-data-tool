@@ -22,7 +22,17 @@ Long format: date, recorder, pan, transect, distance_m, species, cover_pct, note
 A quadrat = pan + transect + distance_m. Total cover per quadrat cannot exceed 100%.
 
 ## Next steps
-1. join.py: link quadrats to sediment samples (99 samples, 33 blocks x 3 replicates;
+1. export.py: export clean data to CSV, Excel and SQLite (long or wide layout)
+2. SQL practice: load the clean data into SQLite and write queries in a
+   queries.sql file, e.g. species per pan, average cover by distance,
+   quadrats with errors. Explain each query so I learn the SQL.
+3. Load the same data into SQL Server Express (I'll install it).
+4. join.py: link quadrats to sediment samples (99 samples, 33 blocks x 3 replicates;
    mapping to quadrats still to be confirmed)
-2. export.py: CSV, Excel and SQLite, long or wide layout
-3. README with usage instructions and an example error report
+5. README with usage instructions and an example error report
+
+## Career goal behind this project
+Building toward environmental data management roles (e.g. EQuIS-based work at
+consultancies). The full workflow I'm aiming to show:
+mobile form (KoBoToolbox) -> validation -> database -> analysis -> Power BI dashboard.
+The validation step mirrors how EQuIS EDP checks data before loading.
